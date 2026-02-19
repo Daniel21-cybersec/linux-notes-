@@ -1,0 +1,32 @@
+# Comandos Básicos de Linux
+
+## Navegación
+
+- ls → Lista archivos
+- cd → Cambiar directorio
+- pwd → Muestra la ruta actual
+
+## Archivos y Carpetas
+
+- mkdir → Crear carpeta
+- touch → Crear archivo
+- rm → Eliminar archivo
+- cp → Copiar
+- mv → Mover o renombrar
+
+## Permisos
+
+- chmod → Cambiar permisos
+- chown → Cambiar propietario
+
+## Procesos
+
+- ps → Ver procesos activos
+- top → Monitor en tiempo real
+- kill → Terminar proceso
+
+---
+
+# Conclusión
+
+Linux es fundamental en ciberseguridad porque la mayoría de servidores y herramientas de seguridad funcionan en este sistema.
